@@ -1,0 +1,13 @@
+scenario_id: ssa_v1
+seed: 42
+
+countries: [KE, NG, ZA]
+sectors: [grocery, fuel, pharmacy, restaurant, apparel, electronics, services, transport]
+city_tiers: [T1, T2, T3]
+size_bands: [micro, small, mid]
+acquirer_types: [bank, fintech, aggregator]
+terminal_types: [QR, POS]
+
+n_merchants: 5000
+weeks: 52
+cycle_weeks: 4

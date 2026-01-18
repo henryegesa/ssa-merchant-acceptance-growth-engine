@@ -1,6 +1,6 @@
 # Executive Summary — Synthetic SSA Merchant Acceptance (v1)
 
-Generated (UTC): 2026-01-18T17:33:47.190031+00:00
+Generated (UTC): 2026-01-18T17:55:12.899530+00:00
 
 ## Dataset scale
 - Merchants: 5,000
